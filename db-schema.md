@@ -40,5 +40,7 @@
 | rating   | int       | not null |
 | description    | text | not null              |
 | surboardId      | int       | not null, foreign key |
+| userId | int | not null, foreign key|
 
 * `surfboardId` references `Surfboards` table
+* `userId` references `Users` table
