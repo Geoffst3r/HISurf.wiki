@@ -1,4 +1,4 @@
-![image]
+![image](https://github.com/Geoffst3r/HISurf/blob/main/images/Database-Schema.PNG)
 ## Users
 
 | Column name    | Data Type     | Details               |
