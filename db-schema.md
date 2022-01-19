@@ -16,6 +16,7 @@
 | description | text         | not null              |
 | image | string(255)         |               |
 | size | int | not null |
+| location | string(50) | not null |
 | ownerId      | int          | not null, foreign key |
 
 * `ownerId` references `Users` table
