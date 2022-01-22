@@ -27,10 +27,10 @@
 |-------------|-----------|-----------------------|
 | id          | int       | not null, primary key |
 | date       | timestamp      | not null              |
-| surboardId    | int       | not null, foreign key |
+| surfboardId    | int       | not null, foreign key |
 | userId | int | not null, foreign key |
 
-* `surboardId` references `Surfboards` table
+* `surfboardId` references `Surfboards` table
 * `userId` references `Users` table
 
 ## Reviews
